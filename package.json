@@ -1,0 +1,20 @@
+{
+  "name": "hardhat-project",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@solarity/chai-zkit": "^0.3.3",
+    "@solarity/hardhat-zkit": "^0.5.17",
+    "@types/chai-as-promised": "^8.0.2",
+    "@types/circomlibjs": "^0.1.6",
+    "ethers": "^6.15.0",
+    "hardhat": "^2.27.0"
+  },
+  "dependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",
+    "@nomicfoundation/hardhat-network-helpers": "^1.1.2",
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "ffjavascript": "^0.3.1"
+  }
+}
